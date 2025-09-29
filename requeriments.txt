@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlmodel
+jinja2
+pandas
+reportlab
+openpyxl
+passlib
